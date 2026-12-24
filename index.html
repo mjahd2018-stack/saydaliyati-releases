@@ -46,7 +46,7 @@ a{color:var(--deep)}a:focus-visible,summary:focus-visible{outline:3px solid var(
 <nav class="top" aria-label="الموقع"><img src="img/icon.png" alt=""><b>صيدليتي</b><a class="x" href="#how">كيف يعمل</a><a class="x" href="#privacy">الخصوصية</a><a href="#install">التثبيت</a></nav>
 <div>
 <div class="say"><h1>هل هذا الدواء عندك في البيت؟</h1><p>صوّر العلبة وأنت في الصيدلية. يخبرك صيدليتي هل هي عندك، وأين تحفظها، ومتى تنتهي.</p>
-<a class="get" href="https://github.com/mjahd2018-stack/saydaliyati-releases/releases/latest/download/saydaliyati.apk">حمّل لأندرويد مجانًا</a><small>الإصدار 1.0.0، بحجم 39 ميغابايت. لا يحتاج حسابًا.</small></div>
+<a class="get" href="https://github.com/mjahd2018-stack/saydaliyati-releases/releases/latest/download/saydaliyati.apk">حمّل لأندرويد مجانًا</a><small>الإصدار 1.1، بحجم 34 ميغابايت. لا يحتاج حسابًا.</small></div>
 <div class="stage"><span class="box" style="--c:#ffc75a;height:150px">مسكنات</span><img class="shot" src="img/check.webp" width="585" height="1266" alt="شاشة نتيجة الفحص: موجود عندك، 36 قرصًا في درج المطبخ"><span class="box" style="--c:#f2958a;height:112px">أطفال</span></div>
 </div></div></header>
 <main>
@@ -63,23 +63,24 @@ a{color:var(--deep)}a:focus-visible,summary:focus-visible{outline:3px solid var(
 <li style="--b:#d9ebe6;--t:#0b4a43"><b>المادة نفسها باسم آخر</b><span>قد يغنيك عن الشراء بعد سؤال الصيدلي.</span></li>
 </ul></div></section>
 <style>
-.how{background:var(--mint)}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px);margin-top:36px}
+.how{background:var(--mint)}.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:36px}
 .steps figure{margin:0}.steps .shot{max-width:290px;margin-inline:auto}.steps figcaption{margin-top:18px;max-width:22em;margin-inline:auto}.steps p{color:#36524e}
 .note{font-size:14px;color:#36524e;margin-top:26px}
 @media(max-width:760px){.steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding:0 18px 12px;gap:18px}.steps figure{flex:0 0 76%;scroll-snap-align:center}}
 </style>
-<section class="band how" id="how"><div class="in"><h2>صوّر العلبة مرة، وهو يتذكر الباقي</h2>
+<section class="band how" id="how"><div class="in"><h2>صوّر العلبة وتاريخها، وهو يتذكر الباقي</h2>
 <div class="steps" tabindex="0" aria-label="شاشات التطبيق">
-<figure><img class="shot" loading="lazy" src="img/review.webp" width="585" height="1266" alt="شاشة مراجعة بيانات الدواء قبل الحفظ"><figcaption><h3>أضف الدواء</h3><p>يقرأ الباركود المربع واسم العلبة، ثم تراجع البيانات قبل حفظها.</p></figcaption></figure>
-<figure><img class="shot" loading="lazy" src="img/home.webp" width="585" height="1266" alt="الشاشة الرئيسية وفيها عدد الأدوية القريبة من الانتهاء والمنتهية"><figcaption><h3>اعرف ما عندك</h3><p>كل عبوة بتاريخها ومكانها، وبحث يفهم الاسم حتى لو أخطأت في كتابته.</p></figcaption></figure>
-<figure><img class="shot" loading="lazy" src="img/alerts.webp" width="585" height="1266" alt="شاشة التنبيهات بالأدوية المنتهية والقريبة من الانتهاء"><figcaption><h3>يصلك تنبيه قبل الانتهاء</h3><p>قبل 90 يومًا، ثم 30، ثم يوم الانتهاء. ويحسب مدة القطرة أو الشراب بعد فتحه.</p></figcaption></figure>
+<figure><img class="shot" loading="lazy" src="img/add.webp" width="585" height="1266" alt="شاشة تصوير تاريخ الانتهاء بعد تصوير العلبة"><figcaption><h3>صوّر صورتين</h3><p>الأولى للعلبة والثانية لتاريخ الانتهاء. لا يُعتمد التاريخ قبل أن تؤكده.</p></figcaption></figure>
+<figure><img class="shot" loading="lazy" src="img/meds.webp" width="585" height="1266" alt="قائمة الأدوية مقسمة: المسكنات، الحساسية، المعدة"><figcaption><h3>كل دواء في قسمه</h3><p>المسكنات وحدها والسكر وحده، وتنقل الدواء إلى قسم آخر متى شئت.</p></figcaption></figure>
+<figure><img class="shot" loading="lazy" src="img/detail.webp" width="585" height="1266" alt="صفحة دواء وفيها لماذا يُستخدم وزر الشرح"><figcaption><h3>اعرف لماذا يُستخدم</h3><p>تجد الاستخدام في وصف الدواء، وشرحًا أوسع بزر واحد، دون أي جرعات.</p></figcaption></figure>
+<figure><img class="shot" loading="lazy" src="img/alerts.webp" width="585" height="1266" alt="شاشة التنبيهات وفيها زر تخلص منه للدواء المنتهي"><figcaption><h3>يصلك تنبيه قبل الانتهاء</h3><p>قبل 90 يومًا، ثم 30، ثم يوم الانتهاء. وللمنتهي زر «تخلص منه».</p></figcaption></figure>
 </div><p class="note">الأدوية الظاهرة في الصور أمثلة. القراءة آلية وقد تخطئ، فراجع البيانات قبل الحفظ.</p></div></section>
 <style>
 .priv{background:var(--deep);color:#fff}.priv .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,6vw,80px);align-items:center}
 .priv p{color:#dcefea;font-size:19px;margin-top:14px}.priv a{color:var(--sun)}.priv ul{list-style:none;margin:0;padding:0}.priv li{padding:16px 0;border-bottom:1px solid #2d6b63;font-size:19px;font-weight:700}.priv li:last-child{border:0}
 @media(max-width:760px){.priv .in{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band priv" id="privacy"><div class="in"><div><h2>أدويتك لا تغادر جوالك</h2><p>هذه النسخة لا تملك إذن الاتصال بالإنترنت، فلا نستطيع نحن ولا أي مستخدم آخر رؤية ما تسجله.</p><p><a href="privacy.html">سياسة الخصوصية</a></p></div>
+<section class="band priv" id="privacy"><div class="in"><div><h2>قائمة أدويتك تبقى في جوالك</h2><p>لا نراها نحن ولا أي مستخدم آخر. يتصل التطبيق بالإنترنت للذكاء الاصطناعي فقط، وبعد موافقتك، فيرسل اسم الدواء أو صورة العلبة لقراءتها دون اسمك أو قائمتك.</p><p><a href="privacy.html">سياسة الخصوصية</a></p></div>
 <ul><li>بدون حساب أو رقم جوال</li><li>بدون إعلانات</li><li>نسخة احتياطية تحفظها حيث تشاء</li><li>مسح كل بياناتك بضغطة</li></ul></div></section>
 <style>
 .ins .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,6vw,80px);align-items:center}
@@ -99,8 +100,9 @@ footer{background:#082f2b;color:#dcefea;font-size:15px}footer .in{display:flex;f
 </style>
 <section class="band faq"><div class="in"><h2>أسئلة قبل التحميل</h2><div>
 <details open><summary>هل يخبرني بالجرعة أو الدواء المناسب؟</summary><p>لا. التطبيق ينظم أدوية بيتك فقط، ولا يشخّص ولا يحدد جرعات. وجود الدواء عندك لا يعني أنه مناسب لك، فاسأل الطبيب أو الصيدلي.</p></details>
-<details><summary>هل يعمل في بلدي؟</summary><p>نعم، تختار بلدك من الدول العربية عند أول تشغيل. إذا لم يكن على العلبة باركود مربع، فصوّرها أو اكتب بياناتها.</p></details>
-<details><summary>هل يقرأ الكتابة العربية على العلبة؟</summary><p>يقرأ في هذه النسخة الأسماء الإنجليزية والأرقام، ثم يقترح الاسم العربي لتراجعه.</p></details>
+<details><summary>هل يعمل في بلدي؟</summary><p>نعم، تختار بلدك من الدول العربية عند أول تشغيل. صوّر العلبة، أو اكتب بياناتها بنفسك.</p></details>
+<details><summary>هل يقرأ الكتابة العربية على العلبة؟</summary><p>نعم، إذا وافقت على استخدام الذكاء الاصطناعي. ودونه يقرأ الأسماء الإنجليزية والأرقام، ثم يقترح الاسم العربي لتراجعه.</p></details>
+<details><summary>هل الذكاء الاصطناعي مجاني؟</summary><p>نعم، وله حد يومي مشترك بين المستخدمين. إذا انتهى يتجدد في اليوم التالي، ويبقى الدليل الداخلي والتنبيهات وبقية التطبيق تعمل بلا إنترنت. وقد يخطئ، فراجع ما يكتبه مع الصيدلي.</p></details>
 <details><summary>هل يوجد للآيفون؟</summary><p>ليس بعد. النسخة الحالية لأندرويد فقط.</p></details>
 <details><summary>ماذا يحدث إذا غيّرت جوالي؟</summary><p>احفظ نسخة احتياطية من «المزيد» قبل ذلك، ثم استعدها في الجوال الجديد. النسخة لا تشمل الصور. حذف التطبيق دون نسخة يحذف بياناتك.</p></details>
 </div></div></section>
